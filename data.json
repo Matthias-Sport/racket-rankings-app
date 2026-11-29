@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T14:45:47.096Z",
+ "generated": "2026-11-29T14:02:33.972Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -705,7 +705,16 @@
    "of": 216,
    "cuadro": 429
   },
-  {"rankingId": "ptg", "kind": "group", "label": "Mas Marrón · 2S26", "pos": null, "of": 51, "wouldBe": 11, "played": 2, "min": 3}
+  {
+   "rankingId": "ptg",
+   "kind": "group",
+   "label": "Mas Marrón · 2S26",
+   "pos": null,
+   "of": 51,
+   "wouldBe": 11,
+   "played": 2,
+   "min": 3
+  }
  ],
  "scouting": {
   "alfredo garcia munoz": {
@@ -808,20 +817,35 @@
   "claudio andrade lucena": {
    "name": "Claudio Andrade Lucena",
    "source": "group",
-   "pos": 6,
-   "matches": []
+   "pos": 5,
+   "matches": [
+    {
+     "date": "2026-11-28",
+     "label": "Fase 273 · Grupo 7",
+     "vs": "Diego de Riaño Carril",
+     "score": "6-1 6-7 [0-1]",
+     "result": "L"
+    }
+   ]
   },
   "ignacio moreno zapatero": {
    "name": "Ignacio Moreno Zapatero",
    "source": "group",
-   "pos": 5,
+   "pos": 6,
    "matches": []
   },
   "diego de riano carril": {
    "name": "Diego de Riaño Carril",
    "source": "group",
-   "pos": 2,
+   "pos": 1,
    "matches": [
+    {
+     "date": "2026-11-28",
+     "label": "Fase 273 · Grupo 7",
+     "vs": "Claudio Andrade Lucena",
+     "score": "1-6 7-6 [1-0]",
+     "result": "W"
+    },
     {
      "date": "2026-11-23",
      "label": "Fase 273 · Grupo 7",
@@ -849,8 +873,22 @@
    "current": true,
    "players": [
     {
-     "name": "Matthias Homan",
+     "name": "Diego de Riaño Carril",
      "pos": 1,
+     "pts": 9,
+     "pj": 3,
+     "pg": 3,
+     "pp": 0,
+     "sg": 6,
+     "sp": 1,
+     "jg": 35,
+     "jp": 29,
+     "me": false,
+     "rank": 1
+    },
+    {
+     "name": "Matthias Homan",
+     "pos": 2,
      "pts": 6,
      "pj": 2,
      "pg": 2,
@@ -860,20 +898,6 @@
      "jg": 24,
      "jp": 3,
      "me": true,
-     "rank": 1
-    },
-    {
-     "name": "Diego de Riaño Carril",
-     "pos": 2,
-     "pts": 6,
-     "pj": 2,
-     "pg": 2,
-     "pp": 0,
-     "sg": 4,
-     "sp": 0,
-     "jg": 26,
-     "jp": 17,
-     "me": false,
      "rank": 2
     },
     {
@@ -905,21 +929,21 @@
      "rank": 4
     },
     {
-     "name": "Ignacio Moreno Zapatero",
+     "name": "Claudio Andrade Lucena",
      "pos": 5,
-     "pts": 0,
-     "pj": 0,
+     "pts": 1,
+     "pj": 1,
      "pg": 0,
-     "pp": 0,
-     "sg": 0,
-     "sp": 0,
-     "jg": 0,
-     "jp": 0,
+     "pp": 1,
+     "sg": 1,
+     "sp": 2,
+     "jg": 12,
+     "jp": 9,
      "me": false,
      "rank": 5
     },
     {
-     "name": "Claudio Andrade Lucena",
+     "name": "Ignacio Moreno Zapatero",
      "pos": 6,
      "pts": 0,
      "pj": 0,
@@ -934,7 +958,7 @@
     }
    ],
    "overall": {
-    "pos": 35,
+    "pos": 36,
     "of": 88
    }
   }
