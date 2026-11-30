@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:02:33.972Z",
+ "generated": "2026-11-30T04:55:02.814Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -624,20 +624,6 @@
    "notes": "Mas Marrón · Pro Padel Coslada"
   },
   {
-   "ext": "cdc:428:94-101",
-   "date": "2026-11-24",
-   "rankingId": "cdc",
-   "type": "singles",
-   "partner": "",
-   "opponents": [
-    "Jesús Revilla Alvarez"
-   ],
-   "score": "6-0 6-4",
-   "result": "W",
-   "notes": "Cuadro 428 · Serie 7",
-   "pos": 101
-  },
-  {
    "ext": "ccvm:44455",
    "phase": 273,
    "date": "2026-11-25",
@@ -723,15 +709,6 @@
    "pos": 93,
    "matches": [
     {
-     "date": "2026-11-24",
-     "label": "Cuadro 428 · Serie 7",
-     "vs": "Manuel de Castro Zurita",
-     "vsPos": 93,
-     "theirPos": 86,
-     "score": "7-5 0-6 8-10",
-     "result": "L"
-    },
-    {
      "date": "2026-11-10",
      "label": "Cuadro 427 · Serie 5",
      "vs": "Jesús González González",
@@ -810,6 +787,15 @@
      "vsPos": 79,
      "theirPos": 84,
      "score": "1-6 7-6 10-8",
+     "result": "W"
+    },
+    {
+     "date": "2026-03-03",
+     "label": "Cuadro 416 · Serie 3",
+     "vs": "Alvaro Hinojosa Poch",
+     "vsPos": 84,
+     "theirPos": 87,
+     "score": "6-3 6-1",
      "result": "W"
     }
    ]
