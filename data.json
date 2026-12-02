@@ -636,6 +636,20 @@
    "score": "6-0 6-2",
    "result": "W",
    "notes": "Fase 273 · Grupo 7 · Jornada 1"
+  },
+  {
+   "ext": "ptg:a9f744b9-1123-4adb-9d54-42b381b86e80",
+   "date": "2026-12-01",
+   "rankingId": "ptg",
+   "type": "doubles",
+   "partner": "Javier",
+   "opponents": [
+    "Pineda",
+    "Jose C."
+   ],
+   "score": "3-6 4-6",
+   "result": "L",
+   "notes": "Mas Marrón · Ciudad de la Raqueta"
   }
  ],
  "upcoming": [
@@ -677,9 +691,9 @@
   {
    "rankingId": "ptg",
    "opponent": "Por emparejar",
-   "deadline": "2026-12-01",
-   "label": "Mas Marrón · Ciudad de la Raqueta · Pista 25 Cubierta · 18:00",
-   "scheduled": "2026-12-01T18:00"
+   "deadline": "2026-12-08",
+   "label": "Mas Marrón · Ciudad de la Raqueta · Pista 22 Cubierta · 18:00",
+   "scheduled": "2026-12-08T18:00"
   }
  ],
  "standings": [
@@ -691,16 +705,7 @@
    "of": 216,
    "cuadro": 429
   },
-  {
-   "rankingId": "ptg",
-   "kind": "group",
-   "label": "Mas Marrón · 2S26",
-   "pos": null,
-   "of": 51,
-   "wouldBe": 15,
-   "played": 2,
-   "min": 3
-  }
+  {"rankingId": "ptg", "kind": "group", "label": "Mas Marrón · 2S26", "pos": 16, "of": 52}
  ],
  "scouting": {
   "alfredo garcia munoz": {
