@@ -725,8 +725,22 @@
    "rankingId": "ptg",
    "opponent": "Por emparejar",
    "deadline": "2026-12-14",
+   "label": "Mas Plata · Hit Padel Indoor · Padel 8 · 19:00",
+   "scheduled": "2026-12-14T19:00"
+  },
+  {
+   "rankingId": "ptg",
+   "opponent": "Por emparejar",
+   "deadline": "2026-12-14",
    "label": "Mas Marrón · Pro Padel Coslada · Padel 5 · 20:30",
    "scheduled": "2026-12-14T20:30"
+  },
+  {
+   "rankingId": "ptg",
+   "opponent": "Por emparejar",
+   "deadline": "2026-12-15",
+   "label": "Mas Plata · Indie · TOKYO · 18:00",
+   "scheduled": "2026-12-15T18:00"
   }
  ],
  "standings": [
@@ -741,9 +755,12 @@
   {
    "rankingId": "ptg",
    "kind": "group",
-   "label": "Mas Marrón · 2S26",
-   "pos": 23,
-   "of": 55
+   "label": "Mas Plata · 2S26",
+   "pos": null,
+   "of": 80,
+   "wouldBe": 25,
+   "played": 0,
+   "min": 3
   }
  ],
  "scouting": {
