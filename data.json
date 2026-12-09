@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:55:48.517Z",
+ "generated": "2026-12-09T18:45:42.026Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -652,20 +652,6 @@
    "notes": "Mas Marrón · Ciudad de la Raqueta"
   },
   {
-   "ext": "ptg:8634be51-0e21-4c45-9a4c-94cbaf1b299d",
-   "date": "2026-12-08",
-   "rankingId": "ptg",
-   "type": "doubles",
-   "partner": "Carlos",
-   "opponents": [
-    "Inij",
-    "Marcel VN"
-   ],
-   "score": "4-6 6-7",
-   "result": "L",
-   "notes": "Mas Marrón · Ciudad de la Raqueta"
-  },
-  {
    "ext": "ccvm:44465",
    "phase": 273,
    "date": "2026-12-02",
@@ -692,6 +678,20 @@
    "result": "L",
    "notes": "Cuadro 429 · Serie 1",
    "pos": 94
+  },
+  {
+   "ext": "ptg:8634be51-0e21-4c45-9a4c-94cbaf1b299d",
+   "date": "2026-12-08",
+   "rankingId": "ptg",
+   "type": "doubles",
+   "partner": "Carlos",
+   "opponents": [
+    "Inij",
+    "Marcel VN"
+   ],
+   "score": "4-6 6-7",
+   "result": "L",
+   "notes": "Mas Marrón · Ciudad de la Raqueta"
   }
  ],
  "upcoming": [
@@ -867,6 +867,13 @@
    "pos": 1,
    "matches": [
     {
+     "date": "2026-12-08",
+     "label": "Fase 273 · Grupo 7",
+     "vs": "Ignacio Moreno Zapatero",
+     "score": "1-6 3-6",
+     "result": "L"
+    },
+    {
      "date": "2026-11-28",
      "label": "Fase 273 · Grupo 7",
      "vs": "Claudio Andrade Lucena",
@@ -902,14 +909,14 @@
     {
      "name": "Diego de Riaño Carril",
      "pos": 1,
-     "pts": 9,
-     "pj": 3,
+     "pts": 10,
+     "pj": 4,
      "pg": 3,
-     "pp": 0,
+     "pp": 1,
      "sg": 6,
-     "sp": 1,
-     "jg": 35,
-     "jp": 29,
+     "sp": 3,
+     "jg": 39,
+     "jp": 41,
      "me": false,
      "rank": 1
     },
@@ -930,14 +937,14 @@
     {
      "name": "Ignacio Moreno Zapatero",
      "pos": 3,
-     "pts": 3,
-     "pj": 1,
-     "pg": 1,
+     "pts": 6,
+     "pj": 2,
+     "pg": 2,
      "pp": 0,
-     "sg": 2,
+     "sg": 4,
      "sp": 0,
-     "jg": 13,
-     "jp": 8,
+     "jg": 25,
+     "jp": 12,
      "me": false,
      "rank": 3
     },
