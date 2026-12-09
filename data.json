@@ -652,6 +652,20 @@
    "notes": "Mas Marrón · Ciudad de la Raqueta"
   },
   {
+   "ext": "ptg:8634be51-0e21-4c45-9a4c-94cbaf1b299d",
+   "date": "2026-12-08",
+   "rankingId": "ptg",
+   "type": "doubles",
+   "partner": "Carlos",
+   "opponents": [
+    "Inij",
+    "Marcel VN"
+   ],
+   "score": "4-6 6-7",
+   "result": "L",
+   "notes": "Mas Marrón · Ciudad de la Raqueta"
+  },
+  {
    "ext": "ccvm:44465",
    "phase": 273,
    "date": "2026-12-02",
@@ -710,9 +724,9 @@
   {
    "rankingId": "ptg",
    "opponent": "Por emparejar",
-   "deadline": "2026-12-08",
-   "label": "Mas Marrón · Ciudad de la Raqueta · Pista 22 Cubierta · 18:00",
-   "scheduled": "2026-12-08T18:00"
+   "deadline": "2026-12-14",
+   "label": "Mas Marrón · Pro Padel Coslada · Padel 5 · 20:30",
+   "scheduled": "2026-12-14T20:30"
   }
  ],
  "standings": [
@@ -728,7 +742,7 @@
    "rankingId": "ptg",
    "kind": "group",
    "label": "Mas Marrón · 2S26",
-   "pos": 21,
+   "pos": 23,
    "of": 55
   }
  ],
