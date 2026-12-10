@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:45:42.026Z",
+ "generated": "2026-12-10T20:39:46.863Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -850,8 +850,15 @@
   "claudio andrade lucena": {
    "name": "Claudio Andrade Lucena",
    "source": "group",
-   "pos": 6,
+   "pos": 4,
    "matches": [
+    {
+     "date": "2026-12-09",
+     "label": "Fase 273 · Grupo 7",
+     "vs": "Maxime Couvreur Couvreur",
+     "score": "6-4 6-4",
+     "result": "W"
+    },
     {
      "date": "2026-11-28",
      "label": "Fase 273 · Grupo 7",
@@ -949,22 +956,36 @@
      "rank": 3
     },
     {
-     "name": "Maxime Couvreur Couvreur",
+     "name": "Claudio Andrade Lucena",
      "pos": 4,
-     "pts": 2,
+     "pts": 4,
      "pj": 2,
-     "pg": 0,
-     "pp": 2,
-     "sg": 0,
-     "sp": 4,
-     "jg": 10,
-     "jp": 25,
+     "pg": 1,
+     "pp": 1,
+     "sg": 3,
+     "sp": 2,
+     "jg": 24,
+     "jp": 17,
      "me": false,
      "rank": 4
     },
     {
-     "name": "Lucas Ayuso Cortina",
+     "name": "Maxime Couvreur Couvreur",
      "pos": 5,
+     "pts": 3,
+     "pj": 3,
+     "pg": 0,
+     "pp": 3,
+     "sg": 0,
+     "sp": 6,
+     "jg": 18,
+     "jp": 37,
+     "me": false,
+     "rank": 5
+    },
+    {
+     "name": "Lucas Ayuso Cortina",
+     "pos": 6,
      "pts": 2,
      "pj": 2,
      "pg": 0,
@@ -973,20 +994,6 @@
      "sp": 4,
      "jg": 10,
      "jp": 25,
-     "me": false,
-     "rank": 5
-    },
-    {
-     "name": "Claudio Andrade Lucena",
-     "pos": 6,
-     "pts": 1,
-     "pj": 1,
-     "pg": 0,
-     "pp": 1,
-     "sg": 1,
-     "sp": 2,
-     "jg": 12,
-     "jp": 9,
      "me": false,
      "rank": 6
     }
