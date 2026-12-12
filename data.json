@@ -727,6 +727,13 @@
    "deadline": "2026-12-14",
    "label": "Mas Plata · Hit Padel Indoor · Padel 8 · 19:00",
    "scheduled": "2026-12-14T19:00"
+  },
+  {
+   "rankingId": "ptg",
+   "opponent": "Por emparejar",
+   "deadline": "2026-12-18",
+   "label": "Mas Plata · La Masó · Pista 9 · 18:00",
+   "scheduled": "2026-12-18T18:00"
   }
  ],
  "standings": [
