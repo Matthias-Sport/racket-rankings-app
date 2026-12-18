@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:55:15.237Z",
+ "generated": "2026-12-18T11:01:26.995Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -871,8 +871,15 @@
   "claudio andrade lucena": {
    "name": "Claudio Andrade Lucena",
    "source": "group",
-   "pos": 2,
+   "pos": 3,
    "matches": [
+    {
+     "date": "2026-12-18",
+     "label": "Fase 273 · Grupo 7",
+     "vs": "Ignacio Moreno Zapatero",
+     "score": "4-6 1-6",
+     "result": "L"
+    },
     {
      "date": "2026-12-15",
      "label": "Fase 273 · Grupo 7",
@@ -956,22 +963,36 @@
      "rank": 1
     },
     {
-     "name": "Claudio Andrade Lucena",
+     "name": "Ignacio Moreno Zapatero",
      "pos": 2,
-     "pts": 7,
+     "pts": 9,
      "pj": 3,
-     "pg": 2,
-     "pp": 1,
-     "sg": 5,
-     "sp": 2,
-     "jg": 36,
-     "jp": 20,
+     "pg": 3,
+     "pp": 0,
+     "sg": 6,
+     "sp": 0,
+     "jg": 37,
+     "jp": 17,
      "me": false,
      "rank": 2
     },
     {
-     "name": "Matthias Homan",
+     "name": "Claudio Andrade Lucena",
      "pos": 3,
+     "pts": 8,
+     "pj": 4,
+     "pg": 2,
+     "pp": 2,
+     "sg": 5,
+     "sp": 4,
+     "jg": 41,
+     "jp": 32,
+     "me": false,
+     "rank": 3
+    },
+    {
+     "name": "Matthias Homan",
+     "pos": 4,
      "pts": 7,
      "pj": 3,
      "pg": 2,
@@ -981,20 +1002,6 @@
      "jg": 32,
      "jp": 16,
      "me": true,
-     "rank": 3
-    },
-    {
-     "name": "Ignacio Moreno Zapatero",
-     "pos": 4,
-     "pts": 6,
-     "pj": 2,
-     "pg": 2,
-     "pp": 0,
-     "sg": 4,
-     "sp": 0,
-     "jg": 25,
-     "jp": 12,
-     "me": false,
      "rank": 4
     },
     {
@@ -1027,7 +1034,7 @@
     }
    ],
    "overall": {
-    "pos": 37,
+    "pos": 38,
     "of": 88
    }
   }
