@@ -45,6 +45,8 @@ hand-entered matches, notes, statuses  -->  browser localStorage only (per devic
 
 **De-duplication:** a result entered on a Next up card becomes a local match (`plan:` id). When the club site later posts the same match (same ranking, opponent and label), the synced one wins and the local one is dropped.
 
+**Booking reminder and the court booker:** for a tennis match with status "Date agreed", the plan card has two checkboxes, "Covered court (cubierta)" and "If my hour is taken, take 30 min earlier". They are stored in the plan as `cubierta` and `earlier` and add those words to the booking reminder's title (`Book tennis for Tuesday at 18:00 cubierta earlier`). The reminder is a 10:00 Madrid event on the day before the match. A separate program on Matthias's Mac (the tennis court booker) reads that title from his calendar and books the court. Do not change the title wording (`Book tennis for <Weekday> at <HH:MM>`, then `cubierta` and/or `earlier`) without changing that program too. Padel never gets the words. Changing a checkbox does not update an event already in Google Calendar: edit the title there (before 09:45 on booking day).
+
 ## 4. How the scraper works (and its limits)
 
 - **Club de Campo:** public HTML pages `cuadro-N` (312 to the newest; it probes for newer ones). Rows are `Pos | surname | name | contra | Pos | surname | name | Gana | Resultados`. The result text is written **from the winner's point of view** (converted to yours). No exact match dates exist, so the match is dated to the **end of the cuadro's play window**.

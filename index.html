@@ -115,6 +115,7 @@ svg text{fill:var(--mute);font-size:11px}
 dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);width:min(520px,94vw);padding:18px}
 dialog::backdrop{background:rgba(0,0,0,.4)}
 label{display:block;font-size:12px;color:var(--mute);margin:10px 0 3px}
+label.cb{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink);margin:8px 0 0;cursor:pointer}label.cb input{width:22px;height:22px;flex:none;margin:0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute);margin-top:4px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
@@ -410,6 +411,13 @@ function resultBlock(u,p){
     :p.score?`<div class="cbtn" style="margin-top:8px"><a class="btn" data-act="emailresult" data-u="${i}" href="${m.href}">✉ Email result to ${esc(m.to)}</a><button class="btn" data-act="markdone" data-u="${i}">✓ Already reported</button></div><div class="mute small">“${esc(m.body)}”. Once you send it, the opponent leaves Next up.</div>`
     :'<div class="mute small" style="margin-top:6px">Enter the score to prepare the email.</div>');
 }
+function bookingOptions(u,p){                                              // tennis only: the court booker reads these words from the event title
+  if(p.status!=='agreed'||!p.when||((db.rankings.find(r=>r.id===u.rankingId)||{}).sport||'tennis')!=='tennis')return '';
+  const b=bookingInfo(u);
+  return `<label class="cb"><input type="checkbox" data-plan="cubierta" ${p.cubierta?'checked':''}><span>Covered court (cubierta)<br><span class="mute small">Bad weather or sun. Books only covered courts, never exterior.</span></span></label>
+    <label class="cb"><input type="checkbox" data-plan="earlier" ${p.earlier?'checked':''}><span>If my hour is taken, take 30 min earlier<br><span class="mute small">Off: takes 30 min later.</span></span></label>
+    <div class="mute small" style="margin-top:6px">Booking reminder title: <b>${esc(b.title)}</b><br>Already in your calendar? Edit the title there, before 09:45 on booking day. Adding it again would create a second event, and only one of them is used.</div>`;
+}
 function planControls(u,i){
   const p=plans[planKey(u)]||{};
   return `<div data-u="${i}" style="margin-top:10px">
@@ -417,6 +425,7 @@ function planControls(u,i){
     ${p.status==='agreed'?`<div><label>Date and time</label><input type="datetime-local" data-plan="when" value="${esc(p.when||'')}"></div>`:''}</div>
     ${p.status==='agreed'&&p.when?`<label>Which hour do you book? (one hour per player per day)</label>
     <select data-plan="slot"><option value="first" ${p.slot!=='second'?'selected':''}>I book the 1st hour (${hhmm(p.when,0)}–${hhmm(p.when,60)})</option><option value="second" ${p.slot==='second'?'selected':''}>I book the 2nd hour (${hhmm(p.when,60)}–${hhmm(p.when,120)})</option></select>`:''}
+    ${bookingOptions(u,p)}
     <label>Note</label><input data-plan="note" value="${esc(p.note||'')}" placeholder="e.g. court 3, bring balls" autocomplete="off">
     ${resultBlock(u,p)}
     <div style="margin-top:10px">${calRows(u,i,p)}</div></div>`;
@@ -518,9 +527,10 @@ function bookingInfo(u){
   const slot=p.slot==='second'?1:0,dayName=new Date(Date.UTC(y,mo-1,d)).toLocaleDateString('en-GB',{weekday:'long',timeZone:'UTC'});
   const sport=(db.rankings.find(r=>r.id===u.rankingId)||{}).sport||'tennis',time=hhmm(p.when,slot*60),span=`${hhmm(p.when,0)}–${hhmm(p.when,matchMinutes(u))}`;
   const prev=new Date(Date.UTC(y,mo-1,d-1));
+  const cov=sport==='tennis'&&!!p.cubierta,earl=sport==='tennis'&&!!p.earlier;   // read by the automatic court booker from the title
   return {p,dp,y,mo,d,h,mi,slot,dayName,sport,time,span,prev,
-    title:`Book ${sport} for ${dayName} at ${time}`,
-    details:`Match vs ${u.opponent} (${u.label}) on ${dayName} ${fmtDate(dp)}, ${span}. You book the ${slot?'2nd':'1st'} hour (${time}); your opponent books the other. Bookings open at 10:00 Madrid time the day before.`};
+    title:`Book ${sport} for ${dayName} at ${time}${cov?' cubierta':''}${earl?' earlier':''}`,
+    details:`Match vs ${u.opponent} (${u.label}) on ${dayName} ${fmtDate(dp)}, ${span}. You book the ${slot?'2nd':'1st'} hour (${time}); your opponent books the other. Bookings open at 10:00 Madrid time the day before.${cov?' Covered court only.':''}${earl?' If that hour is taken, prefer 30 min earlier.':''}`};
 }
 function gcalUrl(kind,u){
   const p=plans[planKey(u)]||{};let title,details,dates;
@@ -1196,7 +1206,7 @@ document.addEventListener('change',e=>{
   const t=e.target.id;
   if(e.target.dataset.plan){const u=sync.upcoming[+e.target.closest('[data-u]').dataset.u],k=planKey(u);
     const nk=e.target.dataset.plan,prevP=plans[k]||{};
-    plans[k]={...prevP,[nk]:e.target.value};
+    plans[k]={...prevP,[nk]:e.target.type==='checkbox'?e.target.checked:e.target.value};
     if(['status','outcome','score'].includes(nk)&&prevP.done)plans[k].done=false;   // changing the result re-opens it
     lsSet('.plans',plans);syncPlanMatch(u);render();return}
   if(e.target.dataset.rmail!==undefined){rmail[e.target.dataset.rmail]=e.target.value.trim();lsSet('.rmail',rmail);toast('Email saved ✓');return}
