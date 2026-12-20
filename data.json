@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:32:14.917Z",
+ "generated": "2026-12-20T10:40:33.218Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -927,7 +927,7 @@
   "diego de riano carril": {
    "name": "Diego de Riaño Carril",
    "source": "group",
-   "pos": 1,
+   "pos": 2,
    "matches": [
     {
      "date": "2026-12-08",
@@ -970,8 +970,22 @@
    "current": true,
    "players": [
     {
-     "name": "Diego de Riaño Carril",
+     "name": "Ignacio Moreno Zapatero",
      "pos": 1,
+     "pts": 12,
+     "pj": 4,
+     "pg": 4,
+     "pp": 0,
+     "sg": 8,
+     "sp": 0,
+     "jg": 49,
+     "jp": 20,
+     "me": false,
+     "rank": 1
+    },
+    {
+     "name": "Diego de Riaño Carril",
+     "pos": 2,
      "pts": 10,
      "pj": 4,
      "pg": 3,
@@ -980,20 +994,6 @@
      "sp": 3,
      "jg": 39,
      "jp": 41,
-     "me": false,
-     "rank": 1
-    },
-    {
-     "name": "Ignacio Moreno Zapatero",
-     "pos": 2,
-     "pts": 9,
-     "pj": 3,
-     "pg": 3,
-     "pp": 0,
-     "sg": 6,
-     "sp": 0,
-     "jg": 37,
-     "jp": 17,
      "me": false,
      "rank": 2
     },
@@ -1012,8 +1012,22 @@
      "rank": 3
     },
     {
-     "name": "Matthias Homan",
+     "name": "Maxime Couvreur Couvreur",
      "pos": 4,
+     "pts": 7,
+     "pj": 5,
+     "pg": 1,
+     "pp": 4,
+     "sg": 2,
+     "sp": 8,
+     "jg": 33,
+     "jp": 53,
+     "me": false,
+     "rank": 4
+    },
+    {
+     "name": "Matthias Homan",
+     "pos": 5,
      "pts": 7,
      "pj": 3,
      "pg": 2,
@@ -1023,39 +1037,25 @@
      "jg": 32,
      "jp": 16,
      "me": true,
-     "rank": 4
-    },
-    {
-     "name": "Maxime Couvreur Couvreur",
-     "pos": 5,
-     "pts": 3,
-     "pj": 3,
-     "pg": 0,
-     "pp": 3,
-     "sg": 0,
-     "sp": 6,
-     "jg": 18,
-     "jp": 37,
-     "me": false,
      "rank": 5
     },
     {
      "name": "Lucas Ayuso Cortina",
      "pos": 6,
-     "pts": 3,
-     "pj": 3,
+     "pts": 4,
+     "pj": 4,
      "pg": 0,
-     "pp": 3,
+     "pp": 4,
      "sg": 0,
-     "sp": 6,
-     "jg": 13,
-     "jp": 37,
+     "sp": 8,
+     "jg": 17,
+     "jp": 49,
      "me": false,
      "rank": 6
     }
    ],
    "overall": {
-    "pos": 38,
+    "pos": 39,
     "of": 88
    }
   }
