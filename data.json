@@ -734,6 +734,20 @@
    "score": "6-2 6-0",
    "result": "W",
    "notes": "Mas Plata · La Masó"
+  },
+  {
+   "ext": "ptg:50a14707-42bb-4ded-8717-e80350cdd6aa",
+   "date": "2026-12-21",
+   "rankingId": "ptg",
+   "type": "doubles",
+   "partner": "Raul Q",
+   "opponents": [
+    "CarlosAlon",
+    "Humberto"
+   ],
+   "score": "6-4 4-6 5-7",
+   "result": "L",
+   "notes": "Mas Plata · Pro Padel Coslada"
   }
  ],
  "upcoming": [
@@ -762,13 +776,6 @@
    "label": "Cuadro 430 · Serie 3",
    "myPos": 94,
    "oppPos": 97
-  },
-  {
-   "rankingId": "ptg",
-   "opponent": "Por emparejar",
-   "deadline": "2026-12-21",
-   "label": "Mas Plata · Pro Padel Coslada · Padel 5 · 20:30",
-   "scheduled": "2026-12-21T20:30"
   }
  ],
  "standings": [
@@ -784,11 +791,8 @@
    "rankingId": "ptg",
    "kind": "group",
    "label": "Mas Plata · 2S26",
-   "pos": null,
-   "of": 81,
-   "wouldBe": 1,
-   "played": 3,
-   "min": 4
+   "pos": 6,
+   "of": 81
   }
  ],
  "scouting": {
