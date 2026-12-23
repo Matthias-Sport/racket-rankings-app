@@ -805,8 +805,11 @@
    "rankingId": "ptg",
    "kind": "group",
    "label": "Mas Plata · 2S26",
-   "pos": 6,
-   "of": 81
+   "pos": null,
+   "of": 81,
+   "wouldBe": 3,
+   "played": 4,
+   "min": 5
   }
  ],
  "scouting": {
