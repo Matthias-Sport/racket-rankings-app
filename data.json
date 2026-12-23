@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:40:33.218Z",
+ "generated": "2026-12-23T05:15:33.803Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -748,6 +748,20 @@
    "score": "6-4 4-6 5-7",
    "result": "L",
    "notes": "Mas Plata · Pro Padel Coslada"
+  },
+  {
+   "ext": "cdc:430:94-97",
+   "date": "2026-12-22",
+   "rankingId": "cdc",
+   "type": "singles",
+   "partner": "",
+   "opponents": [
+    "Carlos Gómez-Múgica de La Rica"
+   ],
+   "score": "6-0 6-1",
+   "result": "W",
+   "notes": "Cuadro 430 · Serie 3",
+   "pos": 94
   }
  ],
  "upcoming": [
@@ -771,21 +785,21 @@
   },
   {
    "rankingId": "cdc",
-   "opponent": "Carlos Gómez-Múgica de La Rica",
-   "deadline": "2026-12-22",
-   "label": "Cuadro 430 · Serie 3",
+   "opponent": "Alberto Fontana Sánchez",
+   "deadline": "2027-01-12",
+   "label": "Cuadro 431 · Serie 5",
    "myPos": 94,
-   "oppPos": 97
+   "oppPos": 89
   }
  ],
  "standings": [
   {
    "rankingId": "cdc",
    "kind": "ladder",
-   "label": "Cuadro 430 · Serie 3",
+   "label": "Cuadro 431 · Serie 5",
    "pos": 94,
    "of": 216,
-   "cuadro": 430
+   "cuadro": 431
   },
   {
    "rankingId": "ptg",
@@ -796,100 +810,100 @@
   }
  ],
  "scouting": {
-  "carlos gomez mugica de la rica": {
-   "name": "Carlos Gómez-Múgica de La Rica",
+  "alberto fontana sanchez": {
+   "name": "Alberto Fontana Sánchez",
    "source": "cuadros",
-   "pos": 97,
+   "pos": 89,
    "matches": [
+    {
+     "date": "2026-12-22",
+     "label": "Cuadro 430 · Serie 3",
+     "vs": "Ignacio Moreno Zapatero",
+     "vsPos": 89,
+     "theirPos": 86,
+     "score": "5-7 1-6",
+     "result": "L"
+    },
     {
      "date": "2026-12-08",
      "label": "Cuadro 429 · Serie 1",
-     "vs": "Alejandro Yuste Martín",
-     "vsPos": 98,
-     "theirPos": 97,
-     "score": "6-0 6-1",
-     "result": "W"
+     "vs": "Manuel de Castro Zurita",
+     "vsPos": 86,
+     "theirPos": 85,
+     "score": "4-6 2-6",
+     "result": "L"
     },
     {
      "date": "2026-11-10",
      "label": "Cuadro 427 · Serie 5",
-     "vs": "Alberto Fontana Sánchez",
-     "vsPos": 85,
-     "theirPos": 90,
-     "score": "4-6 6-3 7-10",
-     "result": "L"
+     "vs": "Carlos Gómez-Múgica de La Rica",
+     "vsPos": 90,
+     "theirPos": 85,
+     "score": "6-4 3-6 10-7",
+     "result": "W"
     },
     {
      "date": "2026-10-27",
      "label": "Cuadro 426 · Serie 3",
-     "vs": "Alejandro Yuste Martín",
-     "vsPos": 90,
-     "theirPos": 93,
-     "score": "6-7 6-2 10-4",
-     "result": "W"
+     "vs": "Javier Mendizábal Patiño",
+     "vsPos": 85,
+     "theirPos": 82,
+     "score": "3-6 6-2 6-7",
+     "result": "L"
     },
     {
      "date": "2026-10-13",
      "label": "Cuadro 425 · Serie 1",
-     "vs": "Fernando Touchard Díaz-Ambrona",
-     "vsPos": 94,
-     "theirPos": 93,
-     "score": "6-1 6-4",
-     "result": "W"
-    },
-    {
-     "date": "2026-06-30",
-     "label": "Cuadro 424 · Serie 3",
-     "vs": "Alfonso del Real Soldevilla",
-     "vsPos": 88,
-     "theirPos": 91,
-     "score": "6-4 4-6 10-1",
-     "result": "W"
+     "vs": "Jesús González González",
+     "vsPos": 82,
+     "theirPos": 81,
+     "score": "5-7 3-6",
+     "result": "L"
     },
     {
      "date": "2026-06-16",
      "label": "Cuadro 423 · Serie 1",
-     "vs": "Iñigo Peñaranda Real",
-     "vsPos": 91,
-     "theirPos": 92,
-     "score": "ret.",
-     "result": "W"
+     "vs": "Antonio de Santiago",
+     "vsPos": 75,
+     "theirPos": 76,
+     "score": "6-10",
+     "result": "L"
     },
     {
      "date": "2026-06-02",
      "label": "Cuadro 422 · Serie 7",
-     "vs": "Jose Alvarez Alfaro",
-     "vsPos": 99,
-     "theirPos": 92,
-     "score": "6-3 6-4",
+     "vs": "Ignacio Moreno Zapatero",
+     "vsPos": 83,
+     "theirPos": 76,
+     "score": "7-6 6-3",
      "result": "W"
     },
     {
      "date": "2026-05-19",
      "label": "Cuadro 421 · Serie 5",
-     "vs": "Pablo Girón Lobera",
-     "vsPos": 87,
-     "theirPos": 92,
-     "score": "7-6 4-6 9-11",
+     "vs": "Antonio Bravo Alvarez",
+     "vsPos": 76,
+     "theirPos": 71,
+     "score": "4-6 4-6",
      "result": "L"
-    },
-    {
-     "date": "2026-05-05",
-     "label": "Cuadro 420 · Serie 3",
-     "vs": "Alvaro Hinojosa Poch",
-     "vsPos": 92,
-     "theirPos": 95,
-     "score": "6-3 6-4",
-     "result": "W"
     },
     {
      "date": "2026-04-21",
      "label": "Cuadro 419 · Serie 1",
-     "vs": "Iván López-Belmonte Encina",
-     "vsPos": 95,
-     "theirPos": 96,
-     "score": "6-4 6-4",
+     "vs": "Alfredo García Muñoz",
+     "vsPos": 72,
+     "theirPos": 71,
+     "score": "7-5 6-4",
      "result": "W"
+    },
+    {
+     "date": "2026-04-07",
+     "label": "Cuadro 418 · Serie 7",
+     "vs": "Pepe Riva Gómez-Jordana",
+     "vsPos": 71,
+     "theirPos": 64,
+     "score": "2-6 3-6",
+     "result": "L"
     }
    ]
   },
