@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:15:33.803Z",
+ "generated": "2026-12-23T12:03:55.865Z",
  "player": "Matthias Homan",
  "rankings": [
   {
@@ -993,14 +993,14 @@
     {
      "name": "Ignacio Moreno Zapatero",
      "pos": 1,
-     "pts": 12,
-     "pj": 4,
-     "pg": 4,
+     "pts": 15,
+     "pj": 5,
+     "pg": 5,
      "pp": 0,
-     "sg": 8,
+     "sg": 10,
      "sp": 0,
-     "jg": 49,
-     "jp": 20,
+     "jg": 62,
+     "jp": 26,
      "me": false,
      "rank": 1
     },
@@ -1063,14 +1063,14 @@
     {
      "name": "Lucas Ayuso Cortina",
      "pos": 6,
-     "pts": 4,
-     "pj": 4,
+     "pts": 5,
+     "pj": 5,
      "pg": 0,
-     "pp": 4,
+     "pp": 5,
      "sg": 0,
-     "sp": 8,
-     "jg": 17,
-     "jp": 49,
+     "sp": 10,
+     "jg": 23,
+     "jp": 62,
      "me": false,
      "rank": 6
     }
